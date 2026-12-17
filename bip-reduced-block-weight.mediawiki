@@ -7,7 +7,7 @@
   Type: Specification
   Assigned: ?
   License: BSD-2-Clause
-  Requires: 110, 141, 145, FIXME-BLAKE2B
+  Requires: 110, 141, 145, 800
 </pre>
 
 == Abstract ==
